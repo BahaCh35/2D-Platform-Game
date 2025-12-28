@@ -1,0 +1,5 @@
+db.properties
+db/schema.sql
+libgdx.png
+music/soundtrack.mp3.mp3
+soundtrack.mp3

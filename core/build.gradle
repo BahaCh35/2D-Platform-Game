@@ -1,0 +1,24 @@
+[compileJava, compileTestJava]*.options*.encoding = 'UTF-8'
+eclipse.project.name = appName + '-core'
+
+// Add assets directory as a resource directory
+
+sourceSets {
+    main {
+        resources {
+            srcDirs = ["assets"]
+        }
+    }
+}
+
+
+dependencies {
+  api "com.badlogicgames.gdx:gdx:$gdxVersion"
+  
+  // MySQL JDBC driver for database connectivity
+  api 'com.mysql:mysql-connector-j:8.0.33'
+
+  if(enableGraalNative == 'true') {
+    implementation "io.github.berstanio:gdx-svmhelper-annotations:$graalHelperVersion"
+  }
+}
